@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional portfolio website for a frontend developer. Clean, responsive, and modern design." />
+    <title>Portfolio | [Your Name]</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-mQ93GrTRe5bk7S+ectF4sTm6GPeE8pvz5C05kaWHF7xXUtgH9mQHJW1gW3PzfbJG" crossorigin="anonymous" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Primary site container -->
+    <div class="page-wrapper">
+        <!-- Navbar -->
+        <header class="site-header sticky-top shadow-sm" id="top">
+            <nav class="navbar navbar-expand-lg navbar-light bg-body-tertiary py-3">
+                <div class="container">
+                    <!-- Brand / logo -->
+                    <a class="navbar-brand fw-bold" href="#top">
+                        <span class="brand-mark">JS</span> <span class="brand-text">[Your Name]</span>
+                    </a>
+
+                    <!-- Mobile hamburger -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-links">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#home">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#about">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#skills">Skills</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#projects">Projects</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#resume">Resume</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#contact">Contact</a>
+                            </li>
+                        </ul>
+                        <button class="btn btn-outline-primary ms-lg-3 theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                            <i class="bi bi-moon-fill"></i>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Page content -->
+        <main>
+            <!-- Hero section -->
+            <section id="home" class="hero-section py-6">
+                <div class="container">
+                    <div class="row align-items-center gy-5">
+                        <div class="col-lg-6">
+                            <span class="eyebrow text-uppercase text-primary fw-semibold">Hello, I&rsquo;m [Your Name]</span>
+                            <h1 class="display-5 fw-bold hero-title">Building modern websites with clean design and fast performance.</h1>
+                            <p class="lead text-muted hero-intro">I am a frontend developer specializing in responsive, accessible, and scalable user experiences using HTML, CSS, JavaScript, and Bootstrap.</p>
+                            <div class="hero-buttons d-flex flex-wrap gap-3 mt-4">
+                                <a href="resume/YourName_CV.pdf" class="btn btn-primary btn-lg" download>
+                                    <i class="bi bi-download me-2"></i>Download CV
+                                </a>
+                                <a href="#contact" class="btn btn-outline-primary btn-lg">
+                                    <i class="bi bi-envelope-fill me-2"></i>Contact Me
+                                </a>
+                            </div>
+                            <div class="hero-highlights d-flex flex-wrap gap-3 mt-5">
+                                <div class="highlight-card p-3 rounded-4 shadow-sm">
+                                    <span class="d-block text-primary fs-5"><i class="bi bi-rocket-fill"></i></span>
+                                    <h6 class="mb-1">Fast Interactions</h6>
+                                    <p class="mb-0 text-muted">Optimized experiences for desktop and mobile.</p>
+                                </div>
+                                <div class="highlight-card p-3 rounded-4 shadow-sm">
+                                    <span class="d-block text-primary fs-5"><i class="bi bi-award-fill"></i></span>
+                                    <h6 class="mb-1">Clean Code</h6>
+                                    <p class="mb-0 text-muted">Semantic HTML, reusable CSS, and component-friendly structure.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="hero-visual position-relative mx-auto">
+                                <div class="hero-glow"></div>
+                                <div class="hero-card shadow-lg rounded-4">
+                                    <div class="hero-image-wrapper mx-auto">
+                                        <img src="images/profile-placeholder.svg" alt="Portrait illustration of [Your Name]" class="hero-image rounded-circle" />
+                                    </div>
+                                    <div class="hero-card-body text-center mt-4">
+                                        <p class="mb-2 text-uppercase text-secondary small letter-spacing">Frontend Developer</p>
+                                        <h3 class="h4 fw-semibold mb-2">[Your Name]</h3>
+                                        <p class="text-muted mb-0">I turn ideas into polished websites that are easy to use and delightful to visit.</p>
+                                    </div>
+                                </div>
+                                <div class="hero-meta position-absolute top-0 start-0 p-3 rounded-4 bg-body shadow-sm">
+                                    <span class="text-muted">Experience</span>
+                                    <strong class="d-block mt-1">3+ Years</strong>
+                                </div>
+                                <div class="hero-meta position-absolute bottom-0 end-0 p-3 rounded-4 bg-body shadow-sm">
+                                    <span class="text-muted">Projects</span>
+                                    <strong class="d-block mt-1">15+ Completed</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="about-section py-6">
+                <div class="container">
+                    <div class="row g-5 align-items-center">
+                        <div class="col-lg-6">
+                            <div class="section-heading mb-4">
+                                <span class="section-label text-primary fw-semibold">About Me</span>
+                                <h2 class="h1 fw-bold">Professional developer with a passion for modern web experiences.</h2>
+                            </div>
+                            <p class="text-muted mb-4">I create polished, accessible websites with a focus on performance, responsive design, and user-friendly interfaces. My workflow combines planning, clean code, and visual refinement to help brands stand out online.</p>
+                            <div class="about-grid row g-3">
+                                <div class="col-sm-6">
+                                    <div class="info-card p-4 rounded-4 shadow-sm h-100">
+                                        <h6 class="mb-2">Career Goal</h6>
+                                        <p class="mb-0 text-muted">Build intuitive applications that connect businesses and users with delightful digital experiences.</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="info-card p-4 rounded-4 shadow-sm h-100">
+                                        <h6 class="mb-2">Education</h6>
+                                        <p class="mb-0 text-muted">B.S. in Computer Science with a strong foundation in web development and UX principles.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="about-summary rounded-4 p-4 p-lg-5 shadow-sm bg-body">
+                                <h3 class="h5 fw-semibold mb-3">A quick snapshot of my strengths</h3>
+                                <ul class="list-unstyled mb-4 about-list">
+                                    <li><span class="badge bg-primary rounded-pill me-2">✓</span>Frontend craftsmanship with pixel-perfect layouts</li>
+                                    <li><span class="badge bg-primary rounded-pill me-2">✓</span>JavaScript-driven interactivity and performance optimization</li>
+                                    <li><span class="badge bg-primary rounded-pill me-2">✓</span>Reusable code structure and Bootstrap-based components</li>
+                                </ul>
+                                <div class="interests">
+                                    <h6 class="mb-3">Personal Interests</h6>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <span class="badge rounded-pill bg-secondary-subtle text-dark">Design systems</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle text-dark">Open source</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle text-dark">Performance tuning</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle text-dark">Creative writing</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="skills" class="skills-section py-6">
+                <div class="container">
+                    <div class="section-heading text-center mb-5">
+                        <span class="section-label text-primary fw-semibold">Skills</span>
+                        <h2 class="h1 fw-bold">Technical strengths built for modern web development.</h2>
+                        <p class="text-muted mx-auto mt-3" style="max-width: 620px;">A balanced skill set across frontend, backend, databases, tooling, and cloud practices to deliver polished results from concept to deployment.</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-4">
+                            <div class="skill-card p-4 rounded-4 shadow-sm h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <span class="badge bg-primary rounded-pill me-3">Frontend</span>
+                                    <i class="bi bi-brush fs-4 text-primary"></i>
+                                </div>
+                                <p class="text-muted mb-4">Crafting interactive interfaces with HTML, CSS, Bootstrap, and JavaScript for seamless user experiences.</p>
+                                <div class="skill-bar mb-3">
+                                    <span class="skill-label">HTML</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar mb-3">
+                                    <span class="skill-label">CSS</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 92%;" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <span class="skill-label">JavaScript</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 88%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-4">
+                            <div class="skill-card p-4 rounded-4 shadow-sm h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <span class="badge bg-primary rounded-pill me-3">Backend</span>
+                                    <i class="bi bi-server fs-4 text-primary"></i>
+                                </div>
+                                <p class="text-muted mb-4">Building APIs and server-side logic with Node.js, Express, and RESTful patterns for reliable application flows.</p>
+                                <div class="skill-bar mb-3">
+                                    <span class="skill-label">Node.js</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 86%;" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar mb-3">
+                                    <span class="skill-label">Express</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 82%;" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <span class="skill-label">APIs</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-4">
+                            <div class="skill-card p-4 rounded-4 shadow-sm h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <span class="badge bg-primary rounded-pill me-3">Database</span>
+                                    <i class="bi bi-inboxes fs-4 text-primary"></i>
+                                </div>
+                                <p class="text-muted mb-4">Designing clean data models and queries for SQL and NoSQL systems that support modern web apps.</p>
+                                <div class="skill-bar mb-3">
+                                    <span class="skill-label">PostgreSQL</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 84%;" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar mb-3">
+                                    <span class="skill-label">MongoDB</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 78%;" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <span class="skill-label">SQL</span>
+                                    <div class="progress bg-surface rounded-pill" style="height: 0.55rem;">
+                                        <div class="progress-bar bg-primary rounded-pill" role="progressbar" style="width: 88%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-4">
+                            <div class="skill-card p-4 rounded-4 shadow-sm h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <span class="badge bg-primary rounded-pill me-3">Tools</span>
+                                    <i class="bi bi-tools fs-4 text-primary"></i>
+                                </div>
+                                <p class="text-muted mb-4">Comfortable using modern tooling for version control, build automation, and code quality tracking.</p>
+                                <div class="skill-tags d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark">Git</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark">VS Code</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark">Webpack</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark">npm</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-4">
+                            <div class="skill-card p-4 rounded-4 shadow-sm h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <span class="badge bg-primary rounded-pill me-3">Cloud</span>
+                                    <i class="bi bi-cloud-upload fs-4 text-primary"></i>
+                                </div>
+                                <p class="text-muted mb-4">Deploying and monitoring sites in the cloud with efficient, repeatable workflows.</p>
+                                <div class="skill-tags d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark">GitHub Pages</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark">Netlify</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark">Vercel</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark">CI/CD</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="projects" class="projects-section py-6">
+                <div class="container">
+                    <div class="section-heading text-center mb-5">
+                        <span class="section-label text-primary fw-semibold">Projects</span>
+                        <h2 class="h1 fw-bold">Selected work demonstrating design and development excellence.</h2>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card rounded-4 shadow-sm overflow-hidden h-100">
+                                <div class="project-image" style="background-image: linear-gradient(135deg, rgba(56, 189, 248, 0.35), rgba(15, 118, 110, 0.35)), url('https://images.unsplash.com/photo-1522199749874-9f3418edee0b?auto=format&fit=crop&w=800&q=80');"></div>
+                                <div class="project-body p-4">
+                                    <span class="badge bg-primary rounded-pill mb-3">E-commerce UI</span>
+                                    <h3 class="h5 fw-bold">Product Showcase</h3>
+                                    <p class="text-muted mb-3">A clean storefront landing page with quick product browsing, filter components, and checkout steps.</p>
+                                    <div class="d-flex flex-wrap gap-2 mb-3 project-tags">
+                                        <span class="badge rounded-pill bg-secondary-subtle">HTML</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle">CSS</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle">JS</span>
+                                    </div>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="btn btn-sm btn-outline-primary">Live demo</a>
+                                        <a href="#" class="btn btn-sm btn-primary">GitHub</a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card rounded-4 shadow-sm overflow-hidden h-100">
+                                <div class="project-image" style="background-image: linear-gradient(135deg, rgba(56, 189, 248, 0.35), rgba(15, 118, 110, 0.35)), url('https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=800&q=80');"></div>
+                                <div class="project-body p-4">
+                                    <span class="badge bg-primary rounded-pill mb-3">Dashboard</span>
+                                    <h3 class="h5 fw-bold">Analytics Panel</h3>
+                                    <p class="text-muted mb-3">Interactive dashboard design with responsive charts, data cards, and easy-to-read summaries.</p>
+                                    <div class="d-flex flex-wrap gap-2 mb-3 project-tags">
+                                        <span class="badge rounded-pill bg-secondary-subtle">Bootstrap</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle">JS</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle">API</span>
+                                    </div>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="btn btn-sm btn-outline-primary">Live demo</a>
+                                        <a href="#" class="btn btn-sm btn-primary">GitHub</a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card rounded-4 shadow-sm overflow-hidden h-100">
+                                <div class="project-image" style="background-image: linear-gradient(135deg, rgba(56, 189, 248, 0.35), rgba(15, 118, 110, 0.35)), url('https://images.unsplash.com/photo-1486951473710-50f1b0c8d3ac?auto=format&fit=crop&w=800&q=80');"></div>
+                                <div class="project-body p-4">
+                                    <span class="badge bg-primary rounded-pill mb-3">Portfolio</span>
+                                    <h3 class="h5 fw-bold">Creative Agency</h3>
+                                    <p class="text-muted mb-3">A modern portfolio concept with smooth transitions, service highlights, and testimonial areas.</p>
+                                    <div class="d-flex flex-wrap gap-2 mb-3 project-tags">
+                                        <span class="badge rounded-pill bg-secondary-subtle">HTML</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle">CSS</span>
+                                        <span class="badge rounded-pill bg-secondary-subtle">Responsive</span>
+                                    </div>
+                                    <div class="d-flex gap-2">
+                                        <a href="#" class="btn btn-sm btn-outline-primary">Live demo</a>
+                                        <a href="#" class="btn btn-sm btn-primary">GitHub</a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="resume" class="resume-section py-6">
+                <div class="container">
+                    <div class="section-heading text-center mb-5">
+                        <span class="section-label text-primary fw-semibold">Resume</span>
+                        <h2 class="h1 fw-bold">Experience and education that shape my development work.</h2>
+                    </div>
+                    <div class="d-flex justify-content-center mb-4">
+                        <a href="resume/YourName_CV.pdf" class="btn btn-primary btn-lg" download>
+                            <i class="bi bi-download me-2"></i>Download Full CV
+                        </a>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="timeline-card p-4 rounded-4 shadow-sm bg-body">
+                                <h3 class="h5 fw-semibold mb-4">Professional Experience</h3>
+                                <div class="timeline-item mb-4">
+                                    <span class="timeline-date">2023 - Present</span>
+                                    <h4 class="mb-1">Frontend Developer</h4>
+                                    <p class="text-muted mb-0">Delivered responsive web products and UI components using Bootstrap, JavaScript, and performance-first best practices.</p>
+                                </div>
+                                <div class="timeline-item mb-4">
+                                    <span class="timeline-date">2021 - 2023</span>
+                                    <h4 class="mb-1">Junior Web Developer</h4>
+                                    <p class="text-muted mb-0">Worked on website redesigns, responsive layout implementations, and accessibility improvements.</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="timeline-date">2020 - 2021</span>
+                                    <h4 class="mb-1">Intern, Web Development</h4>
+                                    <p class="text-muted mb-0">Assisted with front-end builds, testing, and documentation for site launches.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="timeline-card p-4 rounded-4 shadow-sm bg-body">
+                                <h3 class="h5 fw-semibold mb-4">Education</h3>
+                                <div class="timeline-item mb-4">
+                                    <span class="timeline-date">2018 - 2022</span>
+                                    <h4 class="mb-1">B.S. Computer Science</h4>
+                                    <p class="text-muted mb-0">Studied core software engineering, web architecture, algorithms, and user-centered design.</p>
+                                </div>
+                                <div class="timeline-item mb-4">
+                                    <span class="timeline-date">2016 - 2018</span>
+                                    <h4 class="mb-1">Web Development Bootcamp</h4>
+                                    <p class="text-muted mb-0">Completed a fast-paced program covering HTML, CSS, JavaScript, and project delivery techniques.</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="timeline-date">2014 - 2016</span>
+                                    <h4 class="mb-1">High School Diploma</h4>
+                                    <p class="text-muted mb-0">Focused on STEM subjects with extracurricular involvement in coding clubs and design workshops.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contact" class="contact-section py-6">
+                <div class="container">
+                    <div class="row g-5 align-items-center">
+                        <div class="col-lg-5">
+                            <div class="section-heading mb-4">
+                                <span class="section-label text-primary fw-semibold">Contact</span>
+                                <h2 class="h1 fw-bold">Let&rsquo;s build your next digital experience.</h2>
+                            </div>
+                            <p class="text-muted">I&rsquo;m available for freelance work and collaboration. Reach out via email or connect on professional networks for quick responses.</p>
+                            <div class="contact-details mt-4">
+                                <div class="contact-item mb-3">
+                                    <i class="bi bi-envelope-fill text-primary me-2"></i>
+                                    <a href="mailto:hello@example.com" class="text-decoration-none text-muted">hello@example.com</a>
+                                </div>
+                                <div class="contact-item mb-3">
+                                    <i class="bi bi-linkedin text-primary me-2"></i>
+                                    <a href="#" class="text-decoration-none text-muted">linkedin.com/in/yourprofile</a>
+                                </div>
+                                <div class="contact-item mb-3">
+                                    <i class="bi bi-github text-primary me-2"></i>
+                                    <a href="#" class="text-decoration-none text-muted">github.com/yourusername</a>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="bi bi-twitter text-primary me-2"></i>
+                                    <a href="#" class="text-decoration-none text-muted">twitter.com/yourhandle</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="contact-card p-4 p-md-5 rounded-4 shadow-sm bg-body">
+                                <form class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="contactName" class="form-label">Name</label>
+                                        <input type="text" class="form-control" id="contactName" placeholder="Your name" />
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="contactEmail" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="contactEmail" placeholder="you@example.com" />
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="contactSubject" class="form-label">Subject</label>
+                                        <input type="text" class="form-control" id="contactSubject" placeholder="Project idea or question" />
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="contactMessage" class="form-label">Message</label>
+                                        <textarea class="form-control" id="contactMessage" rows="5" placeholder="Tell me briefly about your project..."></textarea>
+                                    </div>
+                                    <div class="col-12 text-end">
+                                        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer py-5">
+            <div class="container text-center">
+                <p class="mb-3 text-muted">Connect with me on social media or send a direct message.</p>
+                <div class="footer-links d-flex justify-content-center gap-3 mb-4">
+                    <a href="#" class="text-muted fs-4" aria-label="GitHub profile"><i class="bi bi-github"></i></a>
+                    <a href="#" class="text-muted fs-4" aria-label="LinkedIn profile"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-muted fs-4" aria-label="Twitter profile"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-muted fs-4" aria-label="Email address"><i class="bi bi-envelope-fill"></i></a>
+                </div>
+                <p class="text-muted small mb-4">© 2026 [Your Name]. All rights reserved.</p>
+                <a href="#top" class="btn btn-outline-primary btn-sm back-to-top">
+                    <i class="bi bi-arrow-up-circle me-2"></i>Back to top
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-z4fQwm7mR3aYi9OVh6C4mds9TpV21wxH0wq4Mnb0Y9FsKPE7RDDboZDFAh7uY0XK" crossorigin="anonymous"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

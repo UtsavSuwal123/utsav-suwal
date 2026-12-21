@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Ram",
+        "party": "ABC",
+        "votes": 4500
+    },
+    {
+        "name": "Hari",
+        "party": "XYZ",
+        "votes": 6200
+    },
+    {
+        "name": "Sita",
+        "party": "DEF",
+        "votes": 5100
+    },
+    {
+        "name": "Gita",
+        "party": "LMN",
+        "votes": 3900
+    },
+    {
+        "name": "Krishna",
+        "party": "PQR",
+        "votes": 5800
+    }
+]

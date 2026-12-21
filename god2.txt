@@ -1,0 +1,132 @@
+<?php
+// ------------------------------------
+// 1. CONNECT TO MYSQL SERVER
+// ------------------------------------
+$servername = "localhost";
+$username = "root";
+$password = "";
+
+// Create connection (without database first)
+$conn = new mysqli($servername, $username, $password);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+echo "Connected to MySQL server <br>";
+
+
+// ------------------------------------
+// 2. CREATE DATABASE
+// ------------------------------------
+$sql = "CREATE DATABASE IF NOT EXISTS school";
+if ($conn->query($sql) === TRUE) {
+    echo "Database created successfully <br>";
+} else {
+    echo "Error creating database: " . $conn->error . "<br>";
+}
+
+
+// ------------------------------------
+// 3. SELECT DATABASE
+// ------------------------------------
+$conn->select_db("school");
+
+
+// ------------------------------------
+// 4. CREATE TABLE
+// ------------------------------------
+$sql = "CREATE TABLE IF NOT EXISTS student (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT,
+    address VARCHAR(100)
+)";
+if ($conn->query($sql) === TRUE) {
+    echo "Table created successfully <br>";
+} else {
+    echo "Error creating table: " . $conn->error . "<br>";
+}
+
+
+// ------------------------------------
+// 5. ALTER TABLE (ADD COLUMN)
+// ------------------------------------
+$sql = "ALTER TABLE student ADD email VARCHAR(50)";
+$conn->query($sql); // ignore error if column already exists
+echo "Column added (if not exists) <br>";
+
+
+// ------------------------------------
+// 6. INSERT DATA
+// ------------------------------------
+$sql = "INSERT INTO student (name, age, address, email)
+VALUES ('Ram', 18, 'Kathmandu', 'ram@gmail.com')";
+if ($conn->query($sql) === TRUE) {
+    echo "Data inserted successfully <br>";
+} else {
+    echo "Insert error: " . $conn->error . "<br>";
+}
+
+
+// ------------------------------------
+// 7. SELECT / FETCH DATA
+// ------------------------------------
+$sql = "SELECT * FROM student";
+$result = $conn->query($sql);
+
+if ($result->num_rows > 0) {
+    echo "<h3>Student Records:</h3>";
+    while($row = $result->fetch_assoc()) {
+        echo "ID: " . $row["id"] . " | ";
+        echo "Name: " . $row["name"] . " | ";
+        echo "Age: " . $row["age"] . " | ";
+        echo "Address: " . $row["address"] . " | ";
+        echo "Email: " . $row["email"] . "<br>";
+    }
+} else {
+    echo "No records found <br>";
+}
+
+
+// ------------------------------------
+// 8. UPDATE DATA
+// ------------------------------------
+$sql = "UPDATE student SET age = 20 WHERE name = 'Ram'";
+if ($conn->query($sql) === TRUE) {
+    echo "Record updated successfully <br>";
+} else {
+    echo "Update error: " . $conn->error . "<br>";
+}
+
+
+// ------------------------------------
+// 9. DELETE RECORD
+// ------------------------------------
+$sql = "DELETE FROM student WHERE name = 'Ram'";
+if ($conn->query($sql) === TRUE) {
+    echo "Record deleted successfully <br>";
+} else {
+    echo "Delete error: " . $conn->error . "<br>";
+}
+
+
+// ------------------------------------
+// 10. DROP DATABASE (WARNING ⚠️)
+// ------------------------------------
+// Uncomment below line ONLY if needed
+/*
+$sql = "DROP DATABASE school";
+if ($conn->query($sql) === TRUE) {
+    echo "Database deleted successfully";
+} else {
+    echo "Drop error: " . $conn->error;
+}
+*/
+
+
+// ------------------------------------
+// 11. CLOSE CONNECTION
+// ------------------------------------
+$conn->close();
+?>

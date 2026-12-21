@@ -1,0 +1,23 @@
+Name of subject in which student scored highest marks
+Name of subject in which student scored lowest marks
+lowest_marks_index=mark_list.index(min(mark_list))
+print(f'Name of subject in which student scored lowest marks is {subject_list[lowest_marks_index]}')
+
+
+Number of subjects in which student scored 80
+find_80=mark_list.find('80')
+print(f'Name of subjects in which student scored 80 is {find_80}')
+
+Modifying List
+Books details are stored as [harry_potter, lord_of_rings, harry_potter, ...]
+Find the position of first occurrence of harry_potter
+Remove the first occurrence of harry_potter and display the list
+Ask user for a book name and check if its present in list
+Add the_hobbit to the end of list and display it
+Insert game_of_thrones at index 2 and display the list
+Count and display how book for lord_of_rings is present in the list
+Remove book from 2nd position. Display removed book and original list
+Display the total number of books in the list
+Display all books of list separated by comma
+Assign book_2 as [math, science, history]. Add all books from it to above list and display.
+Sort the list in descending order based on length of book name and display result.

@@ -1,0 +1,50 @@
+🔹 1. Create Database
+
+
+CREATE DATABASE school;
+
+🔹 3. Create Table
+
+CREATE TABLE student (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT,
+    address VARCHAR(100)
+);
+
+🔹 4. Insert Data
+INSERT INTO student (name, age, address)
+VALUES ('Ram', 18, 'Kathmandu');
+
+🔹 5. View Data
+SELECT * FROM student;
+🔹
+ 6. Update Data
+UPDATE student SET age = 20 WHERE id = 1;
+
+🔹 7. Delete Data
+DELETE FROM student WHERE id = 1;
+
+🔹 8. Drop Table
+DROP TABLE student;
+
+🔹 9. Drop Database
+DROP DATABASE school;
+
+🔹 10. Add Column
+ALTER TABLE student ADD COLUMN email VARCHAR(50); 
+
+🔹 11. Delete Column
+ALTER TABLE student DROP COLUMN email;
+
+ 12. Search with Condition
+SELECT * FROM student
+WHERE age > 18;
+
+🔹 13. Sort Data
+SELECT * FROM student ORDER BY name ASC;
+
+
+-- 2️⃣ Modify the 'name' column type
+ALTER TABLE students
+MODIFY COLUMN name VARCHAR(100);  
